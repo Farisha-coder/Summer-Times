@@ -1,0 +1,10 @@
+# Summer Times
+
+temperature = int(input("Enter the Temperature: "))
+
+if temperature >= 25:
+    print("It is summer")
+    print("Wear light clothes")
+else:
+    print("It is winter")
+    print("Put on a jacket")
